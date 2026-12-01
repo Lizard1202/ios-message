@@ -1,0 +1,218 @@
+[
+  {
+    "id": "1",
+    "name": "10600000000001",
+    "time": "19:28",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": false,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【示例银行】您的账户有一笔模拟消费记录，仅供界面演示。"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "10600000000002",
+    "time": "Yesterday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": false,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【语言学习】今天的学习任务还没有完成，继续加油！"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "10600000000003",
+    "time": "Yesterday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": false,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【示例快递】您的模拟包裹已到达服务站，请及时领取。"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "10600000000004",
+    "time": "Sunday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": true,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【生活商店】会员活动已开启，欢迎查看本周新品。"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "10600000000005",
+    "time": "Saturday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": false,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【二手商城】您的模拟订单状态已更新，请查看详情。"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "10600000000006",
+    "time": "Saturday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": true,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【生活服务】本周清洁服务活动已上线，欢迎体验。"
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "10600000000007",
+    "time": "Saturday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": true,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【示例物流】您的模拟包裹已送达，请查收。"
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "10600000000008",
+    "time": "Saturday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": false,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【示例快递】包裹正在配送中，请耐心等待。"
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "10600000000009",
+    "time": "Friday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": false,
+    "type": "sms",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "【示例餐厅】冬季菜单已上新，欢迎品尝！本条为模拟短信。"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Demo Friend",
+    "time": "Friday",
+    "date": "Fri, Nov 13 at 11:22",
+    "unread": false,
+    "type": "imessage",
+    "messages": [
+      {
+        "direction": "in",
+        "text": "周末有空吗？"
+      },
+      {
+        "direction": "out",
+        "text": "有呀！"
+      },
+      {
+        "direction": "in",
+        "text": "一起去喝咖啡吧。"
+      },
+      {
+        "direction": "out",
+        "text": "好啊！"
+      },
+      {
+        "direction": "in",
+        "text": "周末有空吗？"
+      },
+      {
+        "direction": "out",
+        "text": "有呀！"
+      },
+      {
+        "direction": "in",
+        "text": "一起去喝咖啡吧。"
+      },
+      {
+        "direction": "out",
+        "text": "好啊！"
+      },
+      {
+        "direction": "in",
+        "text": "周末有空吗？"
+      },
+      {
+        "direction": "out",
+        "text": "有呀！"
+      },
+      {
+        "direction": "in",
+        "text": "一起去喝咖啡吧。"
+      },
+      {
+        "direction": "out",
+        "text": "好啊！"
+      },
+      {
+        "direction": "in",
+        "text": "周末有空吗？"
+      },
+      {
+        "direction": "out",
+        "text": "有呀！"
+      },
+      {
+        "direction": "in",
+        "text": "一起去喝咖啡吧。"
+      },
+      {
+        "direction": "out",
+        "text": "好啊！"
+      },
+      {
+        "direction": "in",
+        "text": "周末有空吗？"
+      },
+      {
+        "direction": "out",
+        "text": "有呀！"
+      },
+      {
+        "direction": "in",
+        "text": "一起去喝咖啡吧。"
+      },
+      {
+        "direction": "out",
+        "text": "好啊！"
+      }
+    ]
+  }
+]
